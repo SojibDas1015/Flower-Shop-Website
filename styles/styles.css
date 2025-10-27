@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Lato", sans-serif;
+}
+
+/* shared */
+.primary-btn{
+    font-size: 15px;
+    font-weight: 700;
+    padding: 15px 32px;
+    border: none;
+    background-color: #E55473;
+    color: white;
+    border-radius: 6px;
+}
+
+header{
+    background-color: rgba(229, 84, 115, 0.1);
+}
+.heading-container, .container, #info{
+    width: 75%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.heading-content{
+    max-width: 531px;
+}
+.heading-content *{
+    margin-bottom: 24px;
+}
+.heading-container .heading-img img{
+    width: 100%;
+    vertical-align: middle;
+}
+.heading-content h1{
+    font-size: 60px;
+    font-weight: 800;
+}
+.heading-content p{
+    font-size: 13px;
+    font-weight: 400;
+    max-width: 450px;
+    line-height: 22px;
+}
+
+
+/* featured */
+#featured{
+    padding: 100px 0px;
+}
+.featured-content{
+    max-width: 445px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 36px;
+}
+.feared-title{
+    font-weight: 800;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+.featured-description{
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 22px;
+}
+.featured-flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: end;
+}
+.featured-flower img{
+    width: 100%;
+    vertical-align: middle;
+}
+.featured-flower .flower-img{
+    border-radius: 200px 200px 0px 0px;
+    padding: 20px 20px 0;
+    height: 403px;
+    max-width: 348px;
+    display: flex;
+    align-items: end;
+}
+.color-one{
+    background-color: rgba(167, 33, 98, 0.15);
+}
+.color-two{
+    background-color: rgba(5, 151, 160, 0.15);
+}
+.color-tree{
+    background-color: rgba(71, 125, 17, 0.15);
+}
+
+.flower-description{
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration-line: underline;
+    margin-top: 24px;
+}
+
+/* info section */
+#info{
+    background-color: rgba(39, 39, 39, 0.05);
+    margin-bottom: 96px;
+}
+.cotainer-flex{
+    text-align: center;
+    padding: 64px 0;
+    max-width: 817px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* hot deal */
+#hotdeal{
+    background-color: rgba(229, 84, 115, 0.05);
+    margin-bottom: 96px;
+}
+.hot-deal-title{
+    max-width: 445px;
+}
+.hot-deal-title *{
+    margin-bottom: 20px;
+    text-align: center;
+}
+.hotdear{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 75px 0px;
+}
