@@ -151,12 +151,12 @@ header{
 .hot-deal-img img{
     width: 100%;
 }
+
+/* instagram */
 .instagram-img-container{
+
     display: flex;
     gap: 18px;
-}
-.instagram-img{
-    max-width: 256px;
 }
 .instagram-img-container img{
     width: 100%;
