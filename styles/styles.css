@@ -19,7 +19,7 @@
 header{
     background-color: rgba(229, 84, 115, 0.1);
 }
-.heading-container, .container, #info{
+.heading-container, .container, #info, #instagram, #deal{
     width: 75%;
     max-width: 1440px;
     margin: 0 auto;
@@ -131,12 +131,94 @@ header{
     max-width: 445px;
 }
 .hot-deal-title *{
-    margin-bottom: 20px;
     text-align: center;
+}
+.hot-deal-main-title, .hot-deal-main-description{
+    margin-bottom: 20px;
 }
 .hotdear{
     display: flex;
     align-items: center;
     justify-content: space-evenly;
     padding: 75px 0px;
+}
+.off{
+    color: #E55473;
+}
+.hot-deal-img{
+ max-width: 238px;
+}
+.hot-deal-img img{
+    width: 100%;
+}
+.instagram-img-container{
+    display: flex;
+    gap: 18px;
+}
+.instagram-img{
+    max-width: 256px;
+}
+.instagram-img-container img{
+    width: 100%;
+}
+.instagram-container, .deal-container{
+    margin-bottom: 96px;
+}
+
+.bg-img{
+    background-image: url("../image/Rectangle9.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.deal-container form{
+    max-width: 649px;
+    margin: 0 auto;
+    display: flex;
+    padding-bottom: 91px;
+    gap: 12px;
+}
+.deal-container form input[type="email"]{
+    max-width: 525px;
+    border-radius: 6px;
+    border: none;
+    flex: 1;
+    padding-left: 15px;
+    outline: none;
+}
+.featured-pt{
+    padding-top: 91px;
+}
+
+/* footer */
+#footer{
+    background-color: black;
+    padding: 96px 0;
+}
+.footer-container{
+    color: white;
+    text-align: center;
+    max-width: 468px;
+    margin: 0 auto;
+}
+.footer-container *{
+    margin-bottom: 20px;
+}
+.footer-container h1{
+    font-weight: 800;
+    font-size: 36px;
+}
+.footer-title{
+    color: #E55473;
+}
+.footer-description{
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 22px;
+}
+.copy-right{
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.4);
 }
